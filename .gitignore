@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# model weights, logs and datasets stay out of git
+checkpoints/
+*.pth
+*.pt
+data/
+Market-1501*/
